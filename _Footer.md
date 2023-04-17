@@ -1,2 +1,2 @@
-Made with <3 by the PI org.
+Made with <3 by the PI team.
 You are now entering completely darkness.
