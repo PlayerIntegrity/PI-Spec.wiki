@@ -1,4 +1,3 @@
-# What is PlayerIntegrity?
 PlayerIntegrity (PI for short) is an API server and spec for verifying and approving data exported and imported for use with a network's database.
 
 An example for this would be a user's DDR scores exported from one server, imported to another.
